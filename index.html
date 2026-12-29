@@ -22,8 +22,8 @@ a{color:inherit}a:focus-visible{outline:3px solid #16181d;outline-offset:3px}
 body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 .wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:24px}
 header{padding-block:22px}
-main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 56px;align-items:center}
-.text{padding-block:12px 36px}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:0 48px;align-content:end;align-items:center}
+.text{padding-block:12px 28px}
 h1{margin:0;font:800 clamp(44px,6.2vw,78px)/1 Gabarito,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
 .intro{margin:22px 0;max-width:27em;font-size:20px;text-wrap:pretty}
 .price{margin:0;font-size:20px}
@@ -31,7 +31,7 @@ h1{margin:0;font:800 clamp(44px,6.2vw,78px)/1 Gabarito,system-ui,sans-serif;lett
 .free{margin:0 0 24px;color:#50545e}
 .cta{display:inline-flex;align-items:center;min-height:58px;padding:14px 28px;border-radius:14px;background:#c92f1b;color:#fff;font-weight:600;font-size:19px;line-height:1.2;text-decoration:none}
 .cta:hover{background:#a82413}
-.pic{position:relative;align-self:end;justify-self:center;width:min(100%,calc(100svh - 170px));min-width:min(100%,400px);aspect-ratio:1}
+.pic{position:relative;align-self:end;justify-self:center;width:100%;max-width:610px;margin-top:-38px;aspect-ratio:1}
 .sun{position:absolute;inset:0 0 auto;width:100%;height:auto}
 .pic img{position:absolute;left:7%;bottom:0;width:auto;height:88%}
 .pic p{position:absolute;margin:0;padding:.42em .65em;font:600 clamp(23px,2.7vw,34px)/1.2 Gabarito,system-ui,sans-serif;color:#fff;background:#16181d;border-radius:22px 22px 22px 4px;animation:pop .35s ease-out backwards}
@@ -42,7 +42,8 @@ h1{margin:0;font:800 clamp(44px,6.2vw,78px)/1 Gabarito,system-ui,sans-serif;lett
 footer{border-top:1px solid #dcdee3;font-size:16px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 32px;padding-block:8px}
 footer a{padding:10px 0}
-@media(max-width:760px),(max-width:1000px) and (orientation:portrait){main{grid-template-columns:minmax(0,1fr);align-content:space-between}.pic{width:min(100%,440px)}}
+@media(max-width:760px),(max-width:1000px) and (orientation:portrait){main{grid-template-columns:minmax(0,1fr);align-content:space-between}.pic{max-width:440px;margin-top:0}}
+@media(max-width:600px){.cta{display:flex;justify-content:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){.pic p{animation:none}}
 </style>
 </head>
